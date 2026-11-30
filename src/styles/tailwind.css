@@ -1,0 +1,153 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'ABC Diatype';
+  src: url('https://ona.com/fonts/ABCDiatype-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Martina Plantijn';
+  src: url('https://ona.com/fonts/Martina-Plantijn-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --color-onyx-black: #0a0e19;
+  --color-grey-900: #1f1f1f;
+  --color-grey-800: #636363;
+  --color-grey-700: #818181;
+  --color-grey-600: #cecece;
+  --color-grey-500: #e1e1e1;
+  --color-grey-450: #ececec;
+  --color-grey-400: #f2f2f2;
+  --color-porcelain-grey: #f9f9f9;
+  --color-link-green: #397554;
+  --color-moss-green: #1e3c2c;
+  --color-pistachio-green: #dbefdb;
+  --color-white: #fff;
+  --color-black: #000;
+}
+
+html {
+  font-family: 'ABC Diatype', ui-sans-serif, system-ui, sans-serif;
+  color: #0a0e19;
+  background-color: #ffffff;
+}
+
+body {
+  font-family: 'ABC Diatype', ui-sans-serif, system-ui, sans-serif;
+  color: #0a0e19;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Floating announcement pill */
+.floating-pill {
+  background: rgba(10, 14, 25, 0.96);
+  backdrop-filter: blur(36px);
+  box-shadow: rgba(0, 0, 0, 0.2) 0px 4px 24px, rgba(255, 255, 255, 0.08) 0px 0px 0px 1px inset;
+  transition: box-shadow 0.3s, background 0.3s;
+}
+
+.floating-pill:hover {
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 8px 40px, rgba(255, 255, 255, 0.12) 0px 0px 0px 1px inset;
+}
+
+/* Header menu glass effect */
+.header-menu-glass {
+  border: 0.5px solid rgba(206, 206, 206, 0.22);
+  background: linear-gradient(0deg, rgba(206, 206, 206, 0.3), rgba(206, 206, 206, 0.3)), rgba(255, 255, 255, 0.85);
+}
+
+/* Logo box hover effects */
+.logo-box img {
+  opacity: 0.7;
+  transition: opacity 0.45s linear;
+  filter: grayscale(100%);
+}
+
+.logo-box:hover img {
+  opacity: 1;
+  filter: grayscale(0);
+}
+
+.logo-box span {
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(0px);
+  transition: opacity 0.125s linear, transform 0.25s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.logo-box:hover span {
+  opacity: 1;
+  transform: translateY(-75%);
+}
+
+/* Blog card hover */
+.blog-card:hover {
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.blog-card:hover h3 {
+  text-decoration: underline;
+}
+
+/* Button outline hover */
+.btn-outline:hover {
+  background-color: #0a0e19;
+  border-color: #0a0e19;
+  color: #fff;
+}
+
+/* Stat card hover */
+.stat-card {
+  transition: background-color 300ms;
+}
+
+.stat-card:hover {
+  background-color: #ececec;
+}
+
+/* Enterprise card hover */
+.enterprise-card {
+  transition: border-color 300ms, box-shadow 300ms;
+}
+
+.enterprise-card:hover {
+  border-color: rgba(0,0,0,0.15);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+}
+
+/* Arrow link hover */
+.arrow-link:hover .arrow-icon {
+  transform: translateX(2px);
+}
+
+.arrow-icon {
+  transition: transform 200ms ease-out;
+}
+
+/* Footer menu hover */
+.footer-menu li > * {
+  transition: opacity 0.3s;
+}
+
+.footer-menu:has(a:hover) li > *:not(:hover) {
+  opacity: 0.6;
+}
+
+/* Announcement arrow */
+.announcement-arrow {
+  transition: transform 0.25s;
+}
+
+.floating-pill:hover .announcement-arrow {
+  transform: translateX(3px);
+}
