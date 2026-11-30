@@ -72,6 +72,13 @@ module.exports = {
         'xl': '0.75rem',
         '2xl': '1rem',
       },
+      gridTemplateColumns: {
+        '20': 'repeat(20, minmax(0, 1fr))',
+      },
+      gridColumn: {
+        'span-16': 'span 16 / span 16',
+        'span-20': 'span 20 / span 20',
+      },
       container: {
         center: true,
         padding: '0',

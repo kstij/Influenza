@@ -12,8 +12,9 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: 'Ona · Run background agents',
-  description: 'Run a team of AI software engineers in the cloud. Orchestrated, governed, secured at the kernel.',
+  title: 'Kora · Creator & Influencer Marketing Agency',
+  description:
+    'Launch high-converting influencer campaigns across TikTok, Instagram, and YouTube. Talent casting, creative production, and full-funnel attribution.',
   icons: {
     icon: [{ url: '/favicon.ico', type: 'image/x-icon' }],
   },
@@ -25,7 +26,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="light">
+    <html lang="en" className="light scroll-smooth">
       <head>
         <link
           rel="preload"
@@ -41,12 +42,8 @@ export default function RootLayout({
           type="font/woff2"
           crossOrigin="anonymous"
         />
-
-        <script type="module" async src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fona3698back.builtwithrocket.new&_be=https%3A%2F%2Fappanalytics.rocket.new&_v=0.1.20" />
-        <script type="module" defer src="https://static.rocket.new/rocket-shot.js?v=0.0.3" /></head>
-      <body>
-        {children}
-      </body>
+      </head>
+      <body>{children}</body>
     </html>
   );
 }
